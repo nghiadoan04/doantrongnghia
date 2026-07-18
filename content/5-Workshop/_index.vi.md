@@ -30,4 +30,4 @@ Bạn sẽ học cách xây dựng toàn bộ kiến trúc Cloud-Native trên AW
 6. [Lab 5: Kiến trúc Event-Driven](5.6-Lab5-Event-Driven/)
 7. [Dọn dẹp tài nguyên (Cleanup)](5.7-Cleanup/)
 
-![Genzite Architecture](/images/Genzite.drawio.png)
+![Genzite Architecture](/images/sodo.png)
