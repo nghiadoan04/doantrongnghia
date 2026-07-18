@@ -1,0 +1,39 @@
+---
+title: "Tự đánh giá"
+date: 2024-01-01
+weight: 6
+chapter: false
+pre: " <b> 6. </b> "
+---
+
+Trong suốt thời gian thực tập tại **CÔNG TY TNHH AMAZONE WEB SERVICE VIỆT NAM** từ **17/04/2026** đến **10/07/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
+Trong thời gian tham gia chương trình **First Cloud AI Journey**, tôi đã được tìm hiểu và thực hành các kiến thức về điện toán đám mây trên nền tảng AWS. Tôi đã tiếp cận và triển khai một số dịch vụ như Amazon EC2, VPC, S3, IAM, RDS, CloudWatch và Amazon Cognito; đồng thời nâng cao kỹ năng thiết kế kiến trúc hệ thống, cấu hình tài nguyên, quản lý bảo mật và triển khai ứng dụng trên môi trường đám mây.
+
+Thông qua quá trình học tập và thực hành, tôi đã cải thiện kỹ năng nghiên cứu tài liệu, phân tích và giải quyết vấn đề, làm việc nhóm, viết báo cáo và sử dụng các công cụ hỗ trợ triển khai hệ thống. Bên cạnh đó, tôi cũng hiểu rõ hơn về vai trò của điện toán đám mây và quy trình triển khai hệ thống theo định hướng DevOps.
+
+Về tác phong, tôi luôn chủ động tìm hiểu kiến thức mới, cố gắng hoàn thành đầy đủ các nội dung và nhiệm vụ được giao, tuân thủ quy định của chương trình và tích cực trao đổi với các thành viên trong nhóm. Tôi có tinh thần trách nhiệm, nghiêm túc trong quá trình học tập và luôn tiếp thu những ý kiến đóng góp để cải thiện kiến thức cũng như kỹ năng chuyên môn.
+
+Tuy nhiên, kinh nghiệm thực tế trong việc triển khai và vận hành các hệ thống AWS có quy mô lớn của tôi vẫn còn hạn chế. Trong thời gian tới, tôi sẽ tiếp tục củng cố kiến thức về AWS, Linux, Docker, CI/CD và các công nghệ DevOps nhằm nâng cao khả năng xây dựng, triển khai và quản lý hệ thống trên nền tảng đám mây.
+
+Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
+
+
+| STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
+| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
+| 1   | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ☐   | ✅   | ☐          |
+| 2   | **Khả năng học hỏi**                | Tiếp thu kiến thức mới, học hỏi nhanh                                                            | ✅   | ☐   | ☐          |
+| 3   | **Chủ động**                        | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn                                                  | ✅   | ☐   | ☐          |
+| 4   | **Tinh thần trách nhiệm**           | Hoàn thành công việc đúng hạn, đảm bảo chất lượng                                                | ✅   | ☐   | ☐          |
+| 5   | **Kỷ luật**                         | Tuân thủ giờ giấc, nội quy, quy trình làm việc                                                   | ✅   | ☐   | ☐          |
+| 6   | **Tính cầu tiến**                   | Sẵn sàng nhận feedback và cải thiện bản thân                                                     | ✅   | ☐   | ☐          |
+| 7   | **Giao tiếp**                       | Trình bày ý tưởng, báo cáo công việc rõ ràng                                                     | ✅   | ☐   | ☐          |
+| 8   | **Hợp tác nhóm**                    | Làm việc hiệu quả với đồng nghiệp, tham gia nhóm                                                 | ✅   | ☐   | ☐          |
+| 9   | **Ứng xử chuyên nghiệp**            | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc                                              | ✅   | ☐   | ☐          |
+| 10  | **Tư duy giải quyết vấn đề**        | Nhận diện vấn đề, đề xuất giải pháp, sáng tạo                                                    | ✅   | ☐   | ☐          |
+| 11  | **Đóng góp vào dự án/tổ chức**      | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team                                         | ✅   | ☐   | ☐          |
+| 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ✅   | ☐   | ☐          |
+
+### Cần cải thiện
+
+* Tăng thêm thời gian tìm hiểu sâu về các dịch vụ của AWS
+* Chú ý hơn về việc sử dụng các dịch vụ của AWS 
